@@ -151,3 +151,8 @@ main {
     color: #4A6355;
     font-size: 17px;
 }
+
+.genre {
+    font-size: 20px;
+    border-bottom: #208B59 3px solid;
+}
