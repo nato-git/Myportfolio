@@ -175,3 +175,10 @@ main{
  border-bottom : #208B59 3px solid;
 }
 
+footer{
+ display : flex;
+ justify-content : center;
+ font-size : 15px;
+ margin-top : 30px;
+}
+
