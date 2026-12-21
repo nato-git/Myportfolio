@@ -8,9 +8,8 @@ async function load(){
     const csvContent = rows.map((rows) => {
         const column = rows.split(',');
         return{
-            タイムスタンプ: column[0],
-            日付: column[1],
-            内容: column[2]
+            日付: column[0],
+            内容: column[1]
         }
     })
     csvContent.shift();
