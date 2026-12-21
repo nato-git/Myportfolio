@@ -31,3 +31,10 @@ header h1{
  justify-content : right;
 }
 
+footer{
+ display : flex;
+ justify-content : center;
+ font-size : 15px;
+ margin-top : 30px;
+}
+

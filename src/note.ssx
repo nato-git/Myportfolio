@@ -54,3 +54,18 @@ CLASS date = [
         justify_content = right;
     }
 ]
+
+footer = [
+    position = {
+        display = flex;
+    },
+    alignment = {
+        justify_content = center;
+    },
+    font = {
+        size = 15px;
+    },
+    margin = {
+        top = 30px;
+    }
+]
